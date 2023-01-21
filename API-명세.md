@@ -28,7 +28,7 @@
   - Param: `nickname=닉네임`
 
 - 내 정보
-  - URL: `GET` `/api/users
+  - URL: `GET` `/api/users`
   - Header: None
   - Param: None
   - Cookie: access-token 필요
