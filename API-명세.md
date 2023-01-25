@@ -22,13 +22,56 @@
   - Param: None
 
 ## User
-- 닉네임 중복 체크
-  - URL: `GET` `/api/users/nickname
-  - Header: `Content-Type: application/x-www-form-urlencoded`
-  - Param: `nickname=닉네임`
 
 - 내 정보
   - URL: `GET` `/api/users`
+  - Header: None
+  - Param: None
+  - Cookie: access-token 필요
+
+## Characters
+
+- 닉네임 중복 체크
+  - URL: `GET` `/api/characters/nickname`
+  - Header: `Content-Type: application/x-www-form-urlencoded`
+  - Param: `nickname=닉네임`
+
+- 케릭터 목록 가져오기
+  - URL: `GET` `/api/characters`
+  - Header: `Content-Type: application/x-www-form-urlencoded`
+  - Param: `page=0` (page 0이상 정수)
+
+- 내 케릭터 가져오기
+  - URL: `GET` `/api/characters`
+  - Header: None
+  - Param: `me=true&page=0` (page 0이상 정수, me 파라미터를 줘야 내 케릭터 정보를 내려준다.)
+  - Cookie: access-token 필요
+
+- 내 케릭터 생성하기
+  - URL: `POST` `/api/characters`
+  - Header: `Content-Type: application/json`
+  - Param: None
+  - Body: 
+    ```json
+      {
+        "nickname": "nickname",
+        "":"",
+        "":"",
+        "":"",
+        "":"",
+        "":"",
+      }
+    ```
+  - Cookie: access-token 필요
+
+- 내 케릭터 업데이트하기
+  - URL: `PUT` `/api/characters`
+  - Header: `Content-Type: application/json`
+  - Param: None
+  - Cookie: access-token 필요
+
+- 내 케릭터 삭제하기
+  - URL: `DELETE` `/api/characters`
   - Header: None
   - Param: None
   - Cookie: access-token 필요
