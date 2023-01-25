@@ -55,11 +55,15 @@
     ```json
       {
         "nickname": "nickname",
-        "":"",
-        "":"",
-        "":"",
-        "":"",
-        "":"",
+        "description": "설명",
+        "link": "링크 (optional)",
+        "skill_list": [
+          {
+            "title": "js",
+            "description": "조금 잘함",
+            "progress": 3
+          }
+        ]
       }
     ```
   - Cookie: access-token 필요
@@ -68,6 +72,26 @@
   - URL: `PUT` `/api/characters`
   - Header: `Content-Type: application/json`
   - Param: None
+  - Body: 
+    ```json
+      {
+        "nickname": "nickname",
+        "description": "설명",
+        "link": "링크 (optional)",
+        "skill_list": [
+          {
+            "title": "js",
+            "description": "잘함",
+            "progress": 4
+          },
+          {
+            "title": "ts",
+            "description": "엄청 잘함",
+            "progress": 5
+          }
+        ]
+      }
+    ```
   - Cookie: access-token 필요
 
 - 내 케릭터 삭제하기
