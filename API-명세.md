@@ -1,6 +1,11 @@
 # API 목록
 
 ## Auth
+- 이메일 중복 체크
+  - URL: `GET` `/api/auth/email`
+  - Header: `Content-Type: application/x-www-form-urlencoded`
+  - Param: `email=이메일@닷.컴`
+
 - 회원가입  
   - URL: `POST` `/api/auth/join`
   - Header: `Content-Type: application/x-www-form-urlencoded`
