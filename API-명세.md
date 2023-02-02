@@ -55,7 +55,6 @@
     ```json
       {
         "nickname": "nickname",
-        "description": "설명",
         "link": "링크 (optional)",
         "skill_list": [
           {
@@ -76,7 +75,6 @@
     ```json
       {
         "nickname": "nickname",
-        "description": "설명",
         "link": "링크 (optional)",
         "skill_list": [
           {
